@@ -11,5 +11,5 @@
 - **Kliens / alkalmazás:** újraindítás, gyorsítótár/munkamenet ellenőrzés, alapvető jogosultságok.
 
 ## 3. Dokumentálás és eszkaláció
-- Jegyzőkönyvezd a hibajegyben: mi volt a tünet, mit teszteltél, mi lett az eredmény.
-- Ha jogosultsági, szerver-, tűzfal-, hálózati gerinc- vagy rendszerszintű beavatkozás kell, a már összegyűjtött adatokkal eszkaláld tovább.
+- Jegyzőkönyvezem a hibajegyben: mi volt a tünet, mit teszteltem, mi lett az eredmény.
+- Ha jogosultsági, szerver-, tűzfal-, hálózati gerinc- vagy rendszerszintű beavatkozás kell, a már összegyűjtött adatokkal eszkalálom tovább.
